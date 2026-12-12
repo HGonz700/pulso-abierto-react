@@ -28,7 +28,7 @@ La aplicación permite consultar bitcoin, ethereum y solana mediante la API de C
 Clonar el repositorio:
 
 ```bash
-git clone [https://github.com/locodkno78/pulso-abierto-react.git](https://github.com/locodkno78/pulso-abierto-react.git)
+git clone [https://github.com/HGonz700/pulso-abierto-react.git](https://github.com/HGonz700/pulso-abierto-react.git)
 ```
 
 Ingresar a la carpeta del proyecto:
@@ -121,3 +121,11 @@ El proyecto utiliza integración con GitHub para mantener el despliegue actualiz
 ## Variables de entorno
 
 La configuración actual del proyecto no requiere variables de entorno para su ejecución.
+
+## Verificación final
+
+- **Pruebas ejecutadas:** Análisis estático de código y validación de tipos mediante `npm run lint` (`0 errors, 0 warnings` tras configurar exclusiones de build en `eslint.config.js` y extraer `CURRENT_YEAR` como constante pura en `src/App.tsx`). Verificación funcional de rutas (`/`, `/criptomonedas/:id` y ruta comodín `*` 404), consulta de cotizaciones desde la API de CoinGecko y controles de búsqueda/filtrado.
+- **Build generado correctamente:** Compilación de producción ejecutada sin errores mediante `npm run build` (`tsc -b && vite build`), generando los archivos optimizados en la carpeta `dist/`.
+- **Preview comprobado:** Previsualización local del empaquetado de producción verificada mediante `npm run preview`, confirmando la correcta carga de estilos, navegación entre vistas y consumo de datos.
+- **Despliegue realizado:** Código fuente versionado y publicado en GitHub (`https://github.com/HGonz700/pulso-abierto-react`, rama `main`) y desplegado en producción a través de Vercel.
+- **Fecha de verificación:** 12 de diciembre de 2026.
